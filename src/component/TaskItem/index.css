@@ -1,0 +1,23 @@
+.task-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 60vw;
+}
+.task-heading {
+  color: #ffffff;
+  font-size: 20px;
+}
+.para {
+  background-color: #f3aa4e;
+  height: 35px;
+  color: #323f4b;
+  font-weight: 600;
+  border-radius: 15px;
+  font-size: 15px;
+  width: 150px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}

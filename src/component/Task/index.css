@@ -1,0 +1,82 @@
+* {
+  font-family: 'Roboto';
+}
+.main-container {
+  display: flex;
+  flex-direction: row;
+  background-color: #131213;
+  min-height: 100vh;
+  padding: 20px;
+  align-items: center;
+}
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 25vw;
+  min-height: 80vh;
+  padding: 10px;
+}
+.heading {
+  color: #f3aa4e;
+  text-align: center;
+}
+.label {
+  color: #ffffff;
+  margin-bottom: 10px;
+  align-self: flex-start;
+  padding-left: 22px;
+}
+.input {
+  background-color: #ffffff;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  width: 20vw;
+  height: 35px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+.select {
+  height: 35px;
+  width: 20vw;
+  cursor: pointer;
+  outline: none;
+}
+.button {
+  background-color: #f3aa4e;
+  color: #ffffff;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  height: 40px;
+  border-radius: 10px;
+  width: 120px;
+  margin-top: 10px;
+}
+.tags-taskitem-container {
+  display: flex;
+  flex-direction: column;
+  margin-left: 20px;
+  min-height: 80vh;
+  width: 70vw;
+}
+.tags-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+.tag-heading {
+  color: #ffffff;
+}
+.task-unorder {
+  display: flex;
+  flex-direction: column;
+  padding-left: 0px;
+}
+
+.unorder {
+  display: flex;
+  flex-direction: row;
+  padding-left: 0px;
+}

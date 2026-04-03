@@ -1,0 +1,14 @@
+.list {
+  list-style-type: none;
+}
+.tag-button {
+  background-color: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  outline: none;
+  border: 1px solid #f3aa4e;
+  height: 30px;
+  border-radius: 15px;
+  width: 120px;
+  margin-right: 10px;
+}
